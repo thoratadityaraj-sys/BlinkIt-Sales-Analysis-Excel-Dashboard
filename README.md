@@ -1,6 +1,6 @@
 # 🛒 Blinkit Sales Analysis | Excel Dashboard
 
-![Dashboard Preview](images/dashboard-full.png)
+![Blinkit Sales Analysis Excel Dashboard](Dashboard%20View/Screenshot%202026-11-28%20110359.png)
 
 > An interactive Excel dashboard that turns 8,500+ rows of grocery order data
 > into actionable insights on sales, outlets, and product performance.
