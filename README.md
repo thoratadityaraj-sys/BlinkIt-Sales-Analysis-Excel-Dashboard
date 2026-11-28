@@ -71,7 +71,7 @@ Item Visibility, Item Weight, Sales, Rating.
 | Sales by outlet location | Funnel chart |
 | All metrics by outlet type | Bar charts (total sales, avg sales, items) |
 
-![Charts](Dashboard%20View/Outlet Establishment.png)
+![Charts](Dashboard%20View/Outlet%20Establishment.png)
 
 ### Interactivity
 - 3 slicers: **Outlet Size, Outlet Location, Item Type**
