@@ -84,10 +84,10 @@ Item Visibility, Item Weight, Sales, Rating.
 
 ## 🔍 Key Insights
 
-- - Low Fat items contribute **65%** ($776.3K) of total sales vs **35%** ($425.4K) Regular
+- Low Fat items contribute **65%** ($776.3K) of total sales vs **35%** ($425.4K) Regular
 - **Fruits and Vegetables** is the top-selling category, followed by **Snacks Food**
 - **Medium** outlets generate the most sales
-- **Tier [3]** locations lead in revenue
+- **Tier 3** locations lead in revenue
 - Outlets established in **2018** show the highest sales
 - Average rating stays around **4.0** across segments
 
