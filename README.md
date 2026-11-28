@@ -72,7 +72,9 @@ Item Visibility, Item Weight, Sales, Rating.
 | All metrics by outlet type | Bar charts (total sales, avg sales, items) |
 
 ![Charts](Dashboard%20View/Outlet%20Establishment.png)
-![Charts](Dashboard%20View/Outlet%20Location.png)
+<p align="center">
+  <img src="Dashboard%20View/Outlet%20Location.png" alt="Outlet Location Chart" width="600" />
+</p>
 ### Interactivity
 - 3 slicers: **Outlet Size, Outlet Location, Item Type**
 - All slicers connected to every pivot table via Report Connections
