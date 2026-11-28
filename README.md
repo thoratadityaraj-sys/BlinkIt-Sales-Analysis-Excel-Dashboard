@@ -44,7 +44,7 @@ Item Visibility, Item Weight, Sales, Rating.
 - Converted the range into an Excel Table for easy Pivot Table creation
 - Added a serial number column to count items
 
-![Cleaning](images/data-cleaning-before-after.png)
+![Cleaning](Dashboard%20View/Cleaning.png)
 
 ---
 
