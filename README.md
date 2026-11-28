@@ -76,7 +76,7 @@ Item Visibility, Item Weight, Sales, Rating.
   <img src="Dashboard%20View/Outlet%20Location.png" alt="Outlet Location Chart" width="600" />
 </p>
 ### Interactivity
-- 3 slicers: **Outlet Size, Outlet Location, Item Type**
+- 2 slicers: **Outlet Estaablishment, Outlet Location**
 - All slicers connected to every pivot table via Report Connections
 - Navigation buttons (Home → Pivot sheets, Data → raw data)
 
@@ -119,9 +119,9 @@ Item Visibility, Item Weight, Sales, Rating.
 ---
 
 ## 📂 Repository Contents
-- `Blinkit_Dashboard.xlsx` – final dashboard
-- `data/` – raw dataset
-- `images/` – screenshots
+- `Dashboard View` – Final Dashboard and Charts
+- `Data/` – raw dataset
+- `Images/` – logo used
 
 ## 👤 Author
 **Adityaraj Thorat**
